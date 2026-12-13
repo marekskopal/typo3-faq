@@ -1,7 +1,7 @@
 {
     "name": "marekskopal/typo3-faq",
     "type": "typo3-cms-extension",
-    "description": "FAQ plugin for TYPO3 CMS",
+    "description": "FAQ - FAQ plugin for TYPO3 CMS",
     "keywords": [
         "TYPO3",
         "faq"
@@ -44,7 +44,11 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "ms_faq"
+            "extension-key": "ms_faq",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
         }
     },
     "config": {
